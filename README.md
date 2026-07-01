@@ -6,7 +6,7 @@
 
 Built for the **Full Stack Lead take-home assessment** (Low Carbon Materials Hub).
 
-- **Live**: _add Vercel URL after `vercel deploy`_
+- **Live**: [https://lcm-hub.vercel.app](https://lcm-hub.vercel.app)
 - **Extraction reasoning**: [`EXTRACTION.md`](./EXTRACTION.md)
 - **Data**: [`/data/*.json`](./data) — one JSON per source EPD
 - **Sources**: [`/public/sources/*.pdf`](./public/sources) — the original PDFs, served at runtime so provenance links work
