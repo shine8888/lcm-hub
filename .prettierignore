@@ -1,0 +1,26 @@
+# build outputs
+.next/
+out/
+build/
+dist/
+coverage/
+
+# deps
+node_modules/
+
+# generated
+next-env.d.ts
+*.tsbuildinfo
+
+# data + source PDFs — never reformat these
+data/
+public/sources/
+
+# env
+.env
+.env.*
+
+# lockfiles
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
